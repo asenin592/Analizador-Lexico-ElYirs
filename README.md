@@ -90,13 +90,13 @@ cd <NOMBRE_DEL_REPOSITORIO>
 
 1. Ejecución por defecto
 ```bash
-python src/main_lexer.py
+python Src/main_lexer.py
 ```
 
 2. Analizar un archivo en especifico
 ```bash
-python src/main_lexer.py tests/Invalid/errores1.elypy
-python src/main_lexer.py tests/Valid/programa1.elypy
+python Src/main_lexer.py tests/Invalid/errores1.elypy
+python Src/main_lexer.py tests/Valid/programa1.elypy
 ```
 
 > **Nota**: Asegurate de ejecutarlo desde la raiz del proyecto
@@ -115,7 +115,7 @@ Los archivos de prueba están en `Tests/`:
 | `Tests/Invalid/errores2.elypy` | Con errores | 47 tokens, 7 errores: números mal formados, cadena sin cerrar y agrupadores sin pareja |
 
 ```bash
-python src/main_lexer.py
+python Src/main_lexer.py
 ```
 
 > Por defecto, ya viene el programa1.elypy establecido para ejecutarse.
