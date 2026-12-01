@@ -1,0 +1,10 @@
+# errores1.elypy - Identificadores invalidos y simbolos desconocidos
+# Este archivo NO debe pasar: cada linea marcada provoca un error lexico.
+
+contador = 10
+123abc = 5                 # identificador que empieza con digito
+total = contador + 7 $     # simbolo desconocido '$'
+2variable = contador       # identificador que empieza con digito
+promedio = total ? 2       # simbolo desconocido '?'
+resultado = promedio & 1 ¿ # simbolo desconocido '¿'
+print(resultado)

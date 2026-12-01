@@ -1,0 +1,10 @@
+# errores2.elypy - Numeros mal formados, cadenas y agrupadores
+# Este archivo NO debe pasar: cubre los errores lexicos restantes.
+
+cantidad = 007              # cero a la izquierda
+monto = 1__000              # guion bajo repetido
+medida = 12.3.4             # dos puntos decimales
+codigo = 0xZZ               # digito invalido en hexadecimal
+mensaje = "cadena sin cerrar
+saldo = cantidad + monto)   # cierre sin apertura
+total = (saldo + medida     # apertura sin cierre al terminar el archivo

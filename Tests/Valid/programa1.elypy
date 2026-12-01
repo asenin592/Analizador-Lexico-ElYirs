@@ -1,0 +1,32 @@
+# programa1.elypy - Boleta de calificaciones
+# Ejercita: funciones, parametros, while, for, if/elif/else, += y entrada por teclado.
+def promedio(suma, cantidad):
+    resultado = suma // cantidad
+    return resultado
+
+def es_aprobatorio(nota):
+    return nota >= 70
+
+total = 0
+cantidad = int(input())
+contador = 0
+
+while contador < cantidad:
+    calificacion = int(input())
+    total += calificacion
+    contador += 1
+
+if cantidad > 0:
+    media = promedio(total, cantidad)
+    print(media)
+    if es_aprobatorio(media):
+        print("Aprobado")
+    elif media >= 60:
+        print("Extraordinario")
+    else:
+        print("Reprobado")
+else:
+    print("Sin datos")
+
+for i in range(3):
+    print(i)
