@@ -1,0 +1,84 @@
+Analizando: Tests/Invalid/errores1.elypy
+
+LINEA COL  TIPO                  CATEGORIA           LEXEMA                        VALOR
+----------------------------------------------------------------------------------------
+1     1    COMMENT               ESPECIAL            # errores1.elypy - Identi...  '# errores1.elypy - Identificadores invalidos y simbolos desconocidos'
+1     1    NL                    ESPECIAL            \n                            '\n'
+2     1    COMMENT               ESPECIAL            # Este archivo NO debe pa...  '# Este archivo NO debe pasar: cada linea marcada provoca un error lexico.'
+2     1    NL                    ESPECIAL            \n                            '\n'
+3     1    NL                    ESPECIAL            \n                            '\n'
+4     1    IDENTIFIER            IDENTIFICADOR       contador                      'contador'
+4     10   ASSIGN                OPERADOR_ASIGNACION =                             '='
+4     12   INTEGER               NUMERO              10                            10
+4     14   NEWLINE               ESPECIAL            \n                            '\n'
+5     1    INVALID_IDENTIFIER    ERROR               123abc                        '123abc'
+5     8    ASSIGN                OPERADOR_ASIGNACION =                             '='
+5     10   INTEGER               NUMERO              5                             5
+5     28   COMMENT               ESPECIAL            # identificador que empie...  '# identificador que empieza con digito'
+5     66   NEWLINE               ESPECIAL            \n                            '\n'
+6     1    IDENTIFIER            IDENTIFICADOR       total                         'total'
+6     7    ASSIGN                OPERADOR_ASIGNACION =                             '='
+6     9    IDENTIFIER            IDENTIFICADOR       contador                      'contador'
+6     18   PLUS                  OPERADOR_ARITMETICO +                             '+'
+6     20   INTEGER               NUMERO              7                             7
+6     22   INVALID_CHARACTER     ERROR               $                             '$'
+6     28   COMMENT               ESPECIAL            # simbolo desconocido '$'     "# simbolo desconocido '$'"
+6     53   NEWLINE               ESPECIAL            \n                            '\n'
+7     1    INVALID_IDENTIFIER    ERROR               2variable                     '2variable'
+7     11   ASSIGN                OPERADOR_ASIGNACION =                             '='
+7     13   IDENTIFIER            IDENTIFICADOR       contador                      'contador'
+7     28   COMMENT               ESPECIAL            # identificador que empie...  '# identificador que empieza con digito'
+7     66   NEWLINE               ESPECIAL            \n                            '\n'
+8     1    IDENTIFIER            IDENTIFICADOR       promedio                      'promedio'
+8     10   ASSIGN                OPERADOR_ASIGNACION =                             '='
+8     12   IDENTIFIER            IDENTIFICADOR       total                         'total'
+8     18   INVALID_CHARACTER     ERROR               ?                             '?'
+8     20   INTEGER               NUMERO              2                             2
+8     28   COMMENT               ESPECIAL            # simbolo desconocido '?'     "# simbolo desconocido '?'"
+8     53   NEWLINE               ESPECIAL            \n                            '\n'
+9     1    IDENTIFIER            IDENTIFICADOR       resultado                     'resultado'
+9     11   ASSIGN                OPERADOR_ASIGNACION =                             '='
+9     13   IDENTIFIER            IDENTIFICADOR       promedio                      'promedio'
+9     22   BIT_AND               OPERADOR_BITS       &                             '&'
+9     24   INTEGER               NUMERO              1                             1
+9     26   INVALID_CHARACTER     ERROR               ¿                             '¿'
+9     28   COMMENT               ESPECIAL            # simbolo desconocido '¿'     "# simbolo desconocido '¿'"
+9     53   NEWLINE               ESPECIAL            \n                            '\n'
+10    1    BUILTIN_PRINT         FUNCION_INTEGRADA   print                         'print'
+10    6    LPAREN                AGRUPACION          (                             '('
+10    7    IDENTIFIER            IDENTIFICADOR       resultado                     'resultado'
+10    16   RPAREN                AGRUPACION          )                             ')'
+10    17   NEWLINE               ESPECIAL            \n                            '\n'
+11    1    EOF                   ESPECIAL                                          None
+
+Total de tokens generados: 48
+
+============================================================
+SE ENCONTRARON 5 ERROR(ES):
+
+1. [Léxico] Línea 5, Columna 1: Identificador inválido (posiblemente comienza con números).
+   Lexema problemático: '123abc'
+    123abc = 5                 # identificador que empieza con digito
+    ^
+
+2. [Léxico] Línea 6, Columna 22: Carácter no válido o no reconocido.
+   Lexema problemático: '$'
+    total = contador + 7 $     # simbolo desconocido '$'
+                         ^
+
+3. [Léxico] Línea 7, Columna 1: Identificador inválido (posiblemente comienza con números).
+   Lexema problemático: '2variable'
+    2variable = contador       # identificador que empieza con digito
+    ^
+
+4. [Léxico] Línea 8, Columna 18: Carácter no válido o no reconocido.
+   Lexema problemático: '?'
+    promedio = total ? 2       # simbolo desconocido '?'
+                     ^
+
+5. [Léxico] Línea 9, Columna 26: Carácter no válido o no reconocido.
+   Lexema problemático: '¿'
+    resultado = promedio & 1 ¿ # simbolo desconocido '¿'
+                             ^
+
+============================================================

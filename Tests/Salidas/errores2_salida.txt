@@ -1,0 +1,93 @@
+Analizando: Tests/Invalid/errores2.elypy
+
+LINEA COL  TIPO                  CATEGORIA           LEXEMA                        VALOR
+----------------------------------------------------------------------------------------
+1     1    COMMENT               ESPECIAL            # errores2.elypy - Numero...  '# errores2.elypy - Numeros mal formados, cadenas y agrupadores'
+1     1    NL                    ESPECIAL            \n                            '\n'
+2     1    COMMENT               ESPECIAL            # Este archivo NO debe pa...  '# Este archivo NO debe pasar: cubre los errores lexicos restantes.'
+2     1    NL                    ESPECIAL            \n                            '\n'
+3     1    NL                    ESPECIAL            \n                            '\n'
+4     1    IDENTIFIER            IDENTIFICADOR       cantidad                      'cantidad'
+4     10   ASSIGN                OPERADOR_ASIGNACION =                             '='
+4     12   LEADING_ZERO_NUMBER   ERROR               007                           '007'
+4     29   COMMENT               ESPECIAL            # cero a la izquierda         '# cero a la izquierda'
+4     50   NEWLINE               ESPECIAL            \n                            '\n'
+5     1    IDENTIFIER            IDENTIFICADOR       monto                         'monto'
+5     7    ASSIGN                OPERADOR_ASIGNACION =                             '='
+5     9    INVALID_UNDERSCORE_NUMBERERROR               1__000                        '1__000'
+5     29   COMMENT               ESPECIAL            # guion bajo repetido         '# guion bajo repetido'
+5     50   NEWLINE               ESPECIAL            \n                            '\n'
+6     1    IDENTIFIER            IDENTIFICADOR       medida                        'medida'
+6     8    ASSIGN                OPERADOR_ASIGNACION =                             '='
+6     10   INVALID_NUMBER        ERROR               12.3.4                        '12.3.4'
+6     29   COMMENT               ESPECIAL            # dos puntos decimales        '# dos puntos decimales'
+6     51   NEWLINE               ESPECIAL            \n                            '\n'
+7     1    IDENTIFIER            IDENTIFICADOR       codigo                        'codigo'
+7     8    ASSIGN                OPERADOR_ASIGNACION =                             '='
+7     10   INVALID_NUMBER        ERROR               0xZZ                          '0xZZ'
+7     29   COMMENT               ESPECIAL            # digito invalido en hexa...  '# digito invalido en hexadecimal'
+7     61   NEWLINE               ESPECIAL            \n                            '\n'
+8     1    IDENTIFIER            IDENTIFICADOR       mensaje                       'mensaje'
+8     9    ASSIGN                OPERADOR_ASIGNACION =                             '='
+8     11   UNTERMINATED_STRING   ERROR               "cadena sin cerrar            '"cadena sin cerrar'
+8     29   NEWLINE               ESPECIAL            \n                            '\n'
+9     1    IDENTIFIER            IDENTIFICADOR       saldo                         'saldo'
+9     7    ASSIGN                OPERADOR_ASIGNACION =                             '='
+9     9    IDENTIFIER            IDENTIFICADOR       cantidad                      'cantidad'
+9     18   PLUS                  OPERADOR_ARITMETICO +                             '+'
+9     20   IDENTIFIER            IDENTIFICADOR       monto                         'monto'
+9     25   UNMATCHED_BRACKET     ERROR               )                             ')'
+9     29   COMMENT               ESPECIAL            # cierre sin apertura         '# cierre sin apertura'
+9     50   NEWLINE               ESPECIAL            \n                            '\n'
+10    1    IDENTIFIER            IDENTIFICADOR       total                         'total'
+10    7    ASSIGN                OPERADOR_ASIGNACION =                             '='
+10    9    LPAREN                AGRUPACION          (                             '('
+10    10   IDENTIFIER            IDENTIFICADOR       saldo                         'saldo'
+10    16   PLUS                  OPERADOR_ARITMETICO +                             '+'
+10    18   IDENTIFIER            IDENTIFICADOR       medida                        'medida'
+10    29   COMMENT               ESPECIAL            # apertura sin cierre al ...  '# apertura sin cierre al terminar el archivo'
+10    73   NL                    ESPECIAL            \n                            '\n'
+10    9    UNCLOSED_BRACKET      ERROR               (                             '('
+11    1    EOF                   ESPECIAL                                          None
+
+Total de tokens generados: 47
+
+============================================================
+SE ENCONTRARON 7 ERROR(ES):
+
+1. [Léxico] Línea 4, Columna 12: Los números enteros no pueden tener ceros a la izquierda.
+   Lexema problemático: '007'
+    cantidad = 007              # cero a la izquierda
+               ^
+
+2. [Léxico] Línea 5, Columna 9: Uso inválido de guiones bajos en el número.
+   Lexema problemático: '1__000'
+    monto = 1__000              # guion bajo repetido
+            ^
+
+3. [Léxico] Línea 6, Columna 10: Formato numérico inválido.
+   Lexema problemático: '12.3.4'
+    medida = 12.3.4             # dos puntos decimales
+             ^
+
+4. [Léxico] Línea 7, Columna 10: Formato numérico inválido.
+   Lexema problemático: '0xZZ'
+    codigo = 0xZZ               # digito invalido en hexadecimal
+             ^
+
+5. [Léxico] Línea 8, Columna 11: Cadena de texto sin comilla de cierre.
+   Lexema problemático: '"cadena sin cerrar'
+    mensaje = "cadena sin cerrar
+              ^
+
+6. [Léxico] Línea 9, Columna 25: Símbolo de cierre sin su pareja de apertura.
+   Lexema problemático: ')'
+    saldo = cantidad + monto)   # cierre sin apertura
+                            ^
+
+7. [Léxico] Línea 10, Columna 9: Símbolo de agrupación sin cerrar al finalizar el archivo.
+   Lexema problemático: '('
+    total = (saldo + medida     # apertura sin cierre al terminar el archivo
+            ^
+
+============================================================

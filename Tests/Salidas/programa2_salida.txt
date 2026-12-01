@@ -1,0 +1,186 @@
+Analizando: Tests/Valid/programa2.elypy
+
+LINEA COL  TIPO                  CATEGORIA           LEXEMA                        VALOR
+----------------------------------------------------------------------------------------
+1     1    COMMENT               ESPECIAL            # programa2.elypy - Conve...  '# programa2.elypy - Conversion de temperaturas y conteo'
+1     1    NL                    ESPECIAL            \n                            '\n'
+2     1    COMMENT               ESPECIAL            # Ejercita: enteros en va...  '# Ejercita: enteros en varias bases, booleanos, operadores de comparacion,'
+2     1    NL                    ESPECIAL            \n                            '\n'
+3     1    COMMENT               ESPECIAL            # division entera, modulo...  '# division entera, modulo, for/range, while y funciones con varios parametros.'
+3     1    NL                    ESPECIAL            \n                            '\n'
+4     1    NL                    ESPECIAL            \n                            '\n'
+5     1    DEF                   PALABRA_RESERVADA   def                           'def'
+5     5    IDENTIFIER            IDENTIFICADOR       a_fahrenheit                  'a_fahrenheit'
+5     17   LPAREN                AGRUPACION          (                             '('
+5     18   IDENTIFIER            IDENTIFICADOR       celsius                       'celsius'
+5     25   RPAREN                AGRUPACION          )                             ')'
+5     26   COLON                 PUNTUACION          :                             ':'
+5     27   NEWLINE               ESPECIAL            \n                            '\n'
+6     1    INDENT                ESPECIAL                                          4
+6     5    RETURN                PALABRA_RESERVADA   return                        'return'
+6     12   IDENTIFIER            IDENTIFICADOR       celsius                       'celsius'
+6     20   MULTIPLY              OPERADOR_ARITMETICO *                             '*'
+6     22   INTEGER               NUMERO              9                             9
+6     24   FLOOR_DIVIDE          OPERADOR_ARITMETICO //                            '//'
+6     27   INTEGER               NUMERO              5                             5
+6     29   PLUS                  OPERADOR_ARITMETICO +                             '+'
+6     31   INTEGER               NUMERO              32                            32
+6     33   NEWLINE               ESPECIAL            \n                            '\n'
+7     1    NL                    ESPECIAL            \n                            '\n'
+8     1    DEDENT                ESPECIAL            0                             0
+8     1    DEF                   PALABRA_RESERVADA   def                           'def'
+8     5    IDENTIFIER            IDENTIFICADOR       es_par                        'es_par'
+8     11   LPAREN                AGRUPACION          (                             '('
+8     12   IDENTIFIER            IDENTIFICADOR       numero                        'numero'
+8     18   RPAREN                AGRUPACION          )                             ')'
+8     19   COLON                 PUNTUACION          :                             ':'
+8     20   NEWLINE               ESPECIAL            \n                            '\n'
+9     1    INDENT                ESPECIAL                                          4
+9     5    RETURN                PALABRA_RESERVADA   return                        'return'
+9     12   IDENTIFIER            IDENTIFICADOR       numero                        'numero'
+9     19   MODULO                OPERADOR_ARITMETICO %                             '%'
+9     21   INTEGER               NUMERO              2                             2
+9     23   EQUAL                 OPERADOR_COMPARACION==                            '=='
+9     26   INTEGER               NUMERO              0                             0
+9     27   NEWLINE               ESPECIAL            \n                            '\n'
+10    1    NL                    ESPECIAL            \n                            '\n'
+11    1    DEDENT                ESPECIAL            0                             0
+11    1    IDENTIFIER            IDENTIFICADOR       LIMITE                        'LIMITE'
+11    8    ASSIGN                OPERADOR_ASIGNACION =                             '='
+11    10   INTEGER               NUMERO              100                           100
+11    13   NEWLINE               ESPECIAL            \n                            '\n'
+12    1    IDENTIFIER            IDENTIFICADOR       mascara                       'mascara'
+12    9    ASSIGN                OPERADOR_ASIGNACION =                             '='
+12    11   HEX_INTEGER           NUMERO              0xFF                          255
+12    15   NEWLINE               ESPECIAL            \n                            '\n'
+13    1    IDENTIFIER            IDENTIFICADOR       banderas                      'banderas'
+13    10   ASSIGN                OPERADOR_ASIGNACION =                             '='
+13    12   BINARY_INTEGER        NUMERO              0b1010                        10
+13    18   NEWLINE               ESPECIAL            \n                            '\n'
+14    1    IDENTIFIER            IDENTIFICADOR       grados                        'grados'
+14    8    ASSIGN                OPERADOR_ASIGNACION =                             '='
+14    10   BUILTIN_INT           FUNCION_INTEGRADA   int                           'int'
+14    13   LPAREN                AGRUPACION          (                             '('
+14    14   BUILTIN_INPUT         FUNCION_INTEGRADA   input                         'input'
+14    19   LPAREN                AGRUPACION          (                             '('
+14    20   RPAREN                AGRUPACION          )                             ')'
+14    21   RPAREN                AGRUPACION          )                             ')'
+14    22   NEWLINE               ESPECIAL            \n                            '\n'
+15    1    NL                    ESPECIAL            \n                            '\n'
+16    1    IF                    PALABRA_RESERVADA   if                            'if'
+16    4    IDENTIFIER            IDENTIFICADOR       grados                        'grados'
+16    11   GREATER_THAN          OPERADOR_COMPARACION>                             '>'
+16    13   IDENTIFIER            IDENTIFICADOR       LIMITE                        'LIMITE'
+16    19   COLON                 PUNTUACION          :                             ':'
+16    20   NEWLINE               ESPECIAL            \n                            '\n'
+17    1    INDENT                ESPECIAL                                          4
+17    5    BUILTIN_PRINT         FUNCION_INTEGRADA   print                         'print'
+17    10   LPAREN                AGRUPACION          (                             '('
+17    11   STRING                CADENA              "Fuera de rango"              'Fuera de rango'
+17    27   RPAREN                AGRUPACION          )                             ')'
+17    28   NEWLINE               ESPECIAL            \n                            '\n'
+18    1    DEDENT                ESPECIAL            0                             0
+18    1    ELSE                  PALABRA_RESERVADA   else                          'else'
+18    5    COLON                 PUNTUACION          :                             ':'
+18    6    NEWLINE               ESPECIAL            \n                            '\n'
+19    1    INDENT                ESPECIAL                                          4
+19    5    IDENTIFIER            IDENTIFICADOR       convertido                    'convertido'
+19    16   ASSIGN                OPERADOR_ASIGNACION =                             '='
+19    18   IDENTIFIER            IDENTIFICADOR       a_fahrenheit                  'a_fahrenheit'
+19    30   LPAREN                AGRUPACION          (                             '('
+19    31   IDENTIFIER            IDENTIFICADOR       grados                        'grados'
+19    37   RPAREN                AGRUPACION          )                             ')'
+19    38   NEWLINE               ESPECIAL            \n                            '\n'
+20    5    BUILTIN_PRINT         FUNCION_INTEGRADA   print                         'print'
+20    10   LPAREN                AGRUPACION          (                             '('
+20    11   IDENTIFIER            IDENTIFICADOR       convertido                    'convertido'
+20    21   RPAREN                AGRUPACION          )                             ')'
+20    22   NEWLINE               ESPECIAL            \n                            '\n'
+21    1    NL                    ESPECIAL            \n                            '\n'
+22    1    DEDENT                ESPECIAL            0                             0
+22    1    IDENTIFIER            IDENTIFICADOR       pares                         'pares'
+22    7    ASSIGN                OPERADOR_ASIGNACION =                             '='
+22    9    INTEGER               NUMERO              0                             0
+22    10   NEWLINE               ESPECIAL            \n                            '\n'
+23    1    IDENTIFIER            IDENTIFICADOR       impares                       'impares'
+23    9    ASSIGN                OPERADOR_ASIGNACION =                             '='
+23    11   INTEGER               NUMERO              0                             0
+23    12   NEWLINE               ESPECIAL            \n                            '\n'
+24    1    IDENTIFIER            IDENTIFICADOR       indice                        'indice'
+24    8    ASSIGN                OPERADOR_ASIGNACION =                             '='
+24    10   INTEGER               NUMERO              0                             0
+24    11   NEWLINE               ESPECIAL            \n                            '\n'
+25    1    NL                    ESPECIAL            \n                            '\n'
+26    1    WHILE                 PALABRA_RESERVADA   while                         'while'
+26    7    IDENTIFIER            IDENTIFICADOR       indice                        'indice'
+26    14   LESS_THAN             OPERADOR_COMPARACION<                             '<'
+26    16   INTEGER               NUMERO              10                            10
+26    18   COLON                 PUNTUACION          :                             ':'
+26    19   NEWLINE               ESPECIAL            \n                            '\n'
+27    1    INDENT                ESPECIAL                                          4
+27    5    IF                    PALABRA_RESERVADA   if                            'if'
+27    8    IDENTIFIER            IDENTIFICADOR       es_par                        'es_par'
+27    14   LPAREN                AGRUPACION          (                             '('
+27    15   IDENTIFIER            IDENTIFICADOR       indice                        'indice'
+27    21   RPAREN                AGRUPACION          )                             ')'
+27    22   COLON                 PUNTUACION          :                             ':'
+27    23   NEWLINE               ESPECIAL            \n                            '\n'
+28    1    INDENT                ESPECIAL                                          8
+28    9    IDENTIFIER            IDENTIFICADOR       pares                         'pares'
+28    15   PLUS_ASSIGN           OPERADOR_ASIGNACION +=                            '+='
+28    18   INTEGER               NUMERO              1                             1
+28    19   NEWLINE               ESPECIAL            \n                            '\n'
+29    5    DEDENT                ESPECIAL            4                             4
+29    5    ELSE                  PALABRA_RESERVADA   else                          'else'
+29    9    COLON                 PUNTUACION          :                             ':'
+29    10   NEWLINE               ESPECIAL            \n                            '\n'
+30    1    INDENT                ESPECIAL                                          8
+30    9    IDENTIFIER            IDENTIFICADOR       impares                       'impares'
+30    17   PLUS_ASSIGN           OPERADOR_ASIGNACION +=                            '+='
+30    20   INTEGER               NUMERO              1                             1
+30    21   NEWLINE               ESPECIAL            \n                            '\n'
+31    5    DEDENT                ESPECIAL            4                             4
+31    5    IDENTIFIER            IDENTIFICADOR       indice                        'indice'
+31    12   PLUS_ASSIGN           OPERADOR_ASIGNACION +=                            '+='
+31    15   INTEGER               NUMERO              1                             1
+31    16   NEWLINE               ESPECIAL            \n                            '\n'
+32    1    NL                    ESPECIAL            \n                            '\n'
+33    1    DEDENT                ESPECIAL            0                             0
+33    1    BUILTIN_PRINT         FUNCION_INTEGRADA   print                         'print'
+33    6    LPAREN                AGRUPACION          (                             '('
+33    7    IDENTIFIER            IDENTIFICADOR       pares                         'pares'
+33    12   RPAREN                AGRUPACION          )                             ')'
+33    13   NEWLINE               ESPECIAL            \n                            '\n'
+34    1    BUILTIN_PRINT         FUNCION_INTEGRADA   print                         'print'
+34    6    LPAREN                AGRUPACION          (                             '('
+34    7    IDENTIFIER            IDENTIFICADOR       impares                       'impares'
+34    14   RPAREN                AGRUPACION          )                             ')'
+34    15   NEWLINE               ESPECIAL            \n                            '\n'
+35    1    NL                    ESPECIAL            \n                            '\n'
+36    1    FOR                   PALABRA_RESERVADA   for                           'for'
+36    5    IDENTIFIER            IDENTIFICADOR       k                             'k'
+36    7    IN                    PALABRA_RESERVADA   in                            'in'
+36    10   BUILTIN_RANGE         FUNCION_INTEGRADA   range                         'range'
+36    15   LPAREN                AGRUPACION          (                             '('
+36    16   INTEGER               NUMERO              1                             1
+36    17   COMMA                 PUNTUACION          ,                             ','
+36    19   INTEGER               NUMERO              5                             5
+36    20   RPAREN                AGRUPACION          )                             ')'
+36    21   COLON                 PUNTUACION          :                             ':'
+36    22   NEWLINE               ESPECIAL            \n                            '\n'
+37    1    INDENT                ESPECIAL                                          4
+37    5    BUILTIN_PRINT         FUNCION_INTEGRADA   print                         'print'
+37    10   LPAREN                AGRUPACION          (                             '('
+37    11   IDENTIFIER            IDENTIFICADOR       k                             'k'
+37    13   MULTIPLY              OPERADOR_ARITMETICO *                             '*'
+37    15   IDENTIFIER            IDENTIFICADOR       mascara                       'mascara'
+37    22   RPAREN                AGRUPACION          )                             ')'
+37    23   NEWLINE               ESPECIAL            \n                            '\n'
+38    1    DEDENT                ESPECIAL            0                             0
+38    1    EOF                   ESPECIAL                                          None
+
+Total de tokens generados: 176
+
+============================================================
+Compilación exitosa. No se encontraron errores.
+============================================================
