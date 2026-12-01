@@ -95,8 +95,8 @@ python Src/main_lexer.py
 
 2. Analizar un archivo en especifico
 ```bash
-python Src/main_lexer.py tests/Invalid/errores1.elypy
-python Src/main_lexer.py tests/Valid/programa1.elypy
+python Src/main_lexer.py Tests/Invalid/errores1.elypy
+python Src/main_lexer.py Tests/Valid/programa1.elypy
 ```
 
 > **Nota**: Asegurate de ejecutarlo desde la raiz del proyecto
@@ -118,7 +118,7 @@ Los archivos de prueba están en `Tests/`:
 python Src/main_lexer.py
 ```
 
-> Por defecto, ya viene el programa1.elypy establecido para ejecutarse.
+> Por defecto, ya viene el programa2.elypy establecido para ejecutarse.
 
 **Salida esperada de programa1.elypy**
 
